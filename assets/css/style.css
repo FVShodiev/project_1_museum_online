@@ -1,0 +1,120 @@
+  .anim-item{
+    opacity: 0;
+    animation-duration: 0.8s;
+    animation-fill-mode: forwards;
+    animation-timing-function: cubic-bezier(0.25,0.8,0.25,1);
+  }
+
+  @keyframes slideDown {
+    from{
+      opacity: 0;
+      transform: translateY(-40px);
+    }
+    to{
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .form-top{
+    animation-name: slideDown;
+  }
+
+
+  .navbar-toggler {
+    border: 2px solid #686666e0;
+  }
+
+  .border-control {
+    border-radius: 0 0 5vh 5vh;
+  }
+
+  .control-fradius {
+    border-radius: 5vh 5vh 0 0;
+  }
+
+  .control-text {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .dropdown-menu {
+    width: 5vh;
+  }
+
+
+  .reveal{
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.25, 0.8,0.25,1);
+  }
+
+  body{
+    overflow-x: hidden;
+  }
+
+  .reveal-left{
+    transform: translateX(-60px);
+  }
+
+  .reveal-right{
+    transform: translateX(60px);
+  }
+
+  .reveal.active{
+    opacity: 1;
+    transform:translate(0,0);
+  }
+
+  .text-privet {
+    padding: 5vh;
+  }
+
+  main {
+    min-height: 100vh;
+  }
+
+  .colomn {
+    transition: .5s;
+  }
+
+  .colomn:hover {
+    transform: scale(1.03);
+  }
+
+  .slider-img {
+    transition: .5s ease;
+    overflow: hidden;
+  }
+
+  .slider-img:hover {
+    transform: scale(1.05);
+  }
+
+  .form-control {
+    border: 2px solid #636060da;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    color: #979393a4;
+    max-width: 400px;
+    margin: 0 auto 15px auto;
+    border-radius: 8px;
+  }
+
+  .form-control:hover {
+    border-color: #277ef065;
+  }
+
+  .form-control:focus {
+    border-color: #277ef065;
+    color: #000;
+    box-shadow: none;
+  }
+
+  .autori-form {
+    background-color: #bdafa7c2;
+    padding: 20px;
+    max-width: 500px;
+    margin: auto;
+  }
